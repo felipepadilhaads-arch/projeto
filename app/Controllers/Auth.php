@@ -9,6 +9,6 @@ class Auth extends BaseController
 {
     public function login()
     {
-        echo 'Olá MACAKO';
+        return view('auth/login');
     }
 }

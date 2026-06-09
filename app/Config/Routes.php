@@ -2,8 +2,6 @@
 
 use CodeIgniter\Router\RouteCollection;
 
+//auth
 
-// auth
-//$routes->get('/', 'Home::index');
 $routes->get('/auth/login', 'Auth::login');
-
